@@ -31,8 +31,8 @@
 |     column| datatype|          default|PK|NN|UQ|     FK|AI|UN|
 |-----------|---------|-----------------|--|--|--|-------|--|--|
 |         id|      int|                 | o| o|  |       | o| o|
-|    note_id|      int|                 |  | o|  |note.id|  | o|
 |    user_id|      int|                 |  | o|  |user.id|  | o|
+|    note_id|      int|                 |  | o|  |note.id|  | o|
 |    content|     text|                 |  | o|  |       |  |  |
 |update_time|timestamp|current_timestamp|  | o|  |       |  |  |
 |create_time|timestamp|current_timestamp|  | o|  |       |  |  |
