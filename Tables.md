@@ -3,7 +3,7 @@
 |-----------|------------|-----------------|--|--|--|--|--|--|
 |         id|         int|                 | o| o|  |  | o| o|
 |       name| varchar(64)|                 |  | o|  |  |  |  |
-|      email|varchar(255)|                 |  | o|  |  |  |  |
+|      email|varchar(255)|                 |  | o| o|  |  |  |
 |update_time|   timestamp|current_timestamp|  | o|  |  |  |  |
 |create_time|   timestamp|current_timestamp|  | o|  |  |  |  |
 
@@ -26,6 +26,16 @@
 |       name|        varchar(255)|                 |  | o|  |       |  |  |
 |update_time|           timestamp|current_timestamp|  | o|  |       |  |  |
 |create_time|           timestamp|current_timestamp|  | o|  |       |  |  |
+
+### comment
+|     column| datatype|          default|PK|NN|UQ|     FK|AI|UN|
+|-----------|---------|-----------------|--|--|--|-------|--|--|
+|         id|      int|                 | o| o|  |       | o| o|
+|    note_id|      int|                 | o| o|  |note.id|  | o|
+|    user_id|      int|                 | o| o|  |user.id|  | o|
+|    content|     text|                 |  | o|  |       |  |  |
+|update_time|timestamp|current_timestamp|  | o|  |       |  |  |
+|create_time|timestamp|current_timestamp|  | o|  |       |  |  |
 
 ### authority
 |     column|        datatype|          default|PK|NN|UQ|     FK|AI|UN|
