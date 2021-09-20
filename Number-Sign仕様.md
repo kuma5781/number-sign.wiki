@@ -30,6 +30,6 @@
   - gitの基本(init~push) - https://qiita.com/hayate242/items/a15f24eb068fb74b2f47
   - GitHubでパスワード認証廃止による認証エラーが出た件 - https://qiita.com/atsymd/items/a1ff5a496b78f47ce80e
   - 個人アクセストークンを使用する - https://docs.github.com/ja/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token
-　　 - 個人アクセストークン説明 - https://qiita.com/shiro01/items/e886aa1e4beb404f9038
+  - GitHubがパスワード認証を廃止するらしいので - https://qiita.com/shiro01/items/e886aa1e4beb404f9038
 - How to connect to a MySQL database with Scala and JDBC https://alvinalexander.com/scala/how-to-connect-mysql-database-scala-jdbc-select-query/
 - React+Firebaseでログイン認証 - https://reffect.co.jp/react/react-firebase-auth
