@@ -35,3 +35,4 @@
 - React+Firebaseでログイン認証 - https://reffect.co.jp/react/react-firebase-auth
 - フリーアイコンサイト: https://iconmonstr.com/
 - Reactディレクトリ構成: https://qiita.com/Sotq_17/items/7c7ab9880597336b3ee5
+- dafont使用方法：　https://www.softel.co.jp/blogs/tech/archives/3676
